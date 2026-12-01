@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Muhammad Hakim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">HAKIM<span>.</span></a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="section-block">
+      <h1>Engineering &amp; Software Projects</h1>
+      <p>Filter projects by category or click "View Details" to inspect the problem statement, tools, and outcome.</p>
+
+      <!-- Category Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="iot">IoT &amp; Embedded</button>
+        <button class="filter-btn" data-filter="automation">Industrial Automation</button>
+        <button class="filter-btn" data-filter="web">Web &amp; Dashboard</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="iot">
+          <img src="images/project1.jpeg" alt="IoT Water Quality Monitoring System prototype">
+          <div class="project-body">
+            <span class="badge">IoT &amp; Embedded</span>
+            <h2>IoT-Based Water Quality Monitoring System</h2>
+            <p>Real-time ESP32 water monitoring for catfish aquaculture using pH, turbidity, and temperature sensors.</p>
+            <button class="btn btn-primary open-modal-btn"
+              data-title="IoT-Based Water Quality Monitoring System"
+              data-problem="Catfish farmers struggle to detect sudden drops in water quality manually, leading to fish stress and mortality."
+              data-role="Lead Developer (Hardware Integration, Cloud Logging & Dashboard)"
+              data-tools="ESP32, pH Sensor, Turbidity Sensor, DS18B20, Google Sheets, HTML/CSS/JS"
+              data-outcome="Achieved continuous real-time parameter logging to Google Sheets with a responsive web dashboard for remote monitoring.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="iot">
+          <img src="images/project2.png" alt="Portable Environmental Monitoring PCB in EasyEDA">
+          <div class="project-body">
+            <span class="badge">IoT &amp; Embedded</span>
+            <h2>Portable Environmental Monitoring System</h2>
+            <p>Custom two-layer PCB prototype integrating environmental and ultrasonic sensors with local LCD display.</p>
+            <button class="btn btn-primary open-modal-btn"
+              data-title="Portable Environmental Monitoring System"
+              data-problem="Breadboard prototypes are fragile and unsuitable for portable field measurements."
+              data-role="PCB & Enclosure Designer"
+              data-tools="ESP32, BME280, HC-SR04, I2C LCD1602, EasyEDA, Onshape"
+              data-outcome="Produced a compact two-layer PCB layout and custom 3D enclosure design ready for fabrication.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="automation">
+          <img src="images/project3.jpeg" alt="PLC-Based Motor Control Logic in CODESYS">
+          <div class="project-body">
+            <span class="badge">Industrial Automation</span>
+            <h2>PLC-Based Motor Control System</h2>
+            <p>Industrial ladder logic control system implementing START/STOP and self-holding latching sequences.</p>
+            <button class="btn btn-primary open-modal-btn"
+              data-title="PLC-Based Motor Control System"
+              data-problem="Industrial motors require reliable interlocking and latching circuits to ensure safe continuous operation."
+              data-role="Automation Programmer"
+              data-tools="CODESYS, Ladder Logic Diagram (LD), Industrial Control Simulation"
+              data-outcome="Verified fault-free motor latching and emergency stop response in simulation testing.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-category="web">
+          <img src="images/project4.png" alt="Industrial Pump Station Monitoring Dashboard interface">
+          <div class="project-body">
+            <span class="badge">Web &amp; Dashboard</span>
+            <h2>Industrial Pump Station Monitoring Dashboard</h2>
+            <p>Web-based HMI interface displaying flow rate, pressure, motor temperature, and vibration alerts.</p>
+            <button class="btn btn-primary open-modal-btn"
+              data-title="Industrial Pump Station Monitoring Dashboard"
+              data-problem="Operators need an intuitive visual interface to spot abnormal pump vibration or overheating early."
+              data-role="Frontend & UI Developer"
+              data-tools="HTML5, CSS3, JavaScript"
+              data-outcome="Built a clean monitoring screen with color-coded status indicators for rapid fault awareness.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card" data-category="web">
+          <img src="images/project5.jpeg" alt="IoT Temperature and Humidity 24-Hour SMA Forecasting Dashboard">
+          <div class="project-body">
+            <span class="badge">Web &amp; Dashboard</span>
+            <h2>IoT Telemetry &amp; 24-Hour SMA Forecasting System</h2>
+            <p>ESP32 climate logger with Google Apps Script Simple Moving Average prediction and Looker Studio analytics.</p>
+            <button class="btn btn-primary open-modal-btn"
+              data-title="IoT Temperature & Humidity Monitoring and 24-Hour SMA Forecasting System"
+              data-problem="Raw sensor logs alone do not show short-term environmental trends for proactive planning."
+              data-role="System Architect & Data Analyst"
+              data-tools="ESP32, Google Apps Script, Google Sheets, Looker Studio"
+              data-outcome="Automated 24-hour moving average calculations and interactive trend visualizations.">
+              View Details
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="closeModalBtn" class="close-modal" aria-label="Close modal">&times;</button>
+      <h2 id="modalTitle">Project Title</h2>
+      <p><strong>Problem Statement:</strong> <span id="modalProblem"></span></p>
+      <p><strong>My Role:</strong> <span id="modalRole"></span></p>
+      <p><strong>Tools Used:</strong> <span id="modalTools"></span></p>
+      <p><strong>Outcome:</strong> <span id="modalOutcome"></span></p>
+      <a href="https://github.com/hakimmokhtar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View on GitHub</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-name">Muhammad Hakim Bin Mokhtar</p>
+      <p class="footer-role">Industrial Automation Electronics Undergraduate @ UMPSA</p>
+      <div class="social-links">
+        <a href="https://github.com/hakimmokhtar" target="_blank" rel="noopener noreferrer">Github</a>
+        <a href="https://www.linkedin.com/in/hakimmokhtar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hakimmokhtar1998@gmail.com">Email</a>
+        <a href="https://wa.me/60136343231" target="_blank">Contact Me on WhatsApp</a>
+      </div>
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Muhammad Hakim Bin Mokhtar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
