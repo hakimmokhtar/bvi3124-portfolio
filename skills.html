@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Muhammad Hakim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">HAKIM<span>.</span></a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html" class="active">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="section-block">
+      <h1>My Skills &amp; Competencies</h1>
+      <p>A combination of industrial automation engineering, IoT hardware prototyping, web development, and organizational leadership.</p>
+
+      <!-- Skill Tabs -->
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-target="techSkills">Technical Skills</button>
+        <button class="tab-btn" data-target="softSkills">Soft Skills &amp; Languages</button>
+      </div>
+
+      <!-- Technical Skills Tab -->
+      <div id="techSkills" class="tab-panel active">
+        <div class="skill-item">
+          <div class="skill-info"><span>Industrial Automation (Omron PLC, MX2 VFD, TM5 COBOT, Wecon PLC/HMI)</span><span>90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>IoT &amp; Embedded Systems (ESP32, Arduino, BME280, DS18B20, pH &amp; Turbidity Sensors)</span><span>85%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Web Development (HTML5, CSS3, JavaScript, MySQL, Streamlit)</span><span>80%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Programming Languages (C/C++, Python, SQL)</span><span>75%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info"><span>Engineering Software (CX-Programmer, CODESYS, EasyEDA, AutoCAD, EPLAN)</span><span>85%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+        </div>
+      </div>
+
+      <!-- Soft Skills & Languages Tab -->
+      <div id="softSkills" class="tab-panel">
+        <div class="two-col-grid">
+          <article class="info-card">
+            <h2>Soft Skills</h2>
+            <ol>
+              <li>Project Management &amp; Event Coordination</li>
+              <li>Leadership &amp; Organizational Governance</li>
+              <li>Effective Communication &amp; Public Relations</li>
+              <li>Teamwork &amp; Cross-Functional Collaboration</li>
+              <li>Time Management &amp; Problem Solving</li>
+            </ol>
+          </article>
+          <article class="info-card">
+            <h3>Languages</h3>
+            <ul>
+              <li><strong>Malay:</strong> Fluent (Native)</li>
+              <li><strong>English:</strong> Working Proficiency (Technical &amp; Written)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-name">Muhammad Hakim Bin Mokhtar</p>
+      <p class="footer-role">Industrial Automation Electronics Undergraduate @ UMPSA</p>
+      <div class="social-links">
+        <a href="https://github.com/hakimmokhtar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hakimmokhtar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hakimmokhtar1998@gmail.com">Email</a>
+        <a href="https://wa.me/60136343231" target="_blank">Contact Me on WhatsApp</a>
+
+      </div>
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Muhammad Hakim Bin Mokhtar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
