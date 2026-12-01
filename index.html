@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Hakim | Personal Portfolio</title>
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">HAKIM<span>.</span></a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">Dark Mode</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-text">
+        <p id="greetingText" class="greeting">Welcome to my portfolio.</p>
+        <h1>Muhammad Hakim Bin Mokhtar</h1>
+        <h2 class="tagline"><span id="typingText"></span><span class="cursor">|</span></h2>
+        <p class="intro">
+          I am an Industrial Automation Electronics undergraduate at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA) with hands-on experience in industrial vision inspection, PLC programming, and IoT systems. I enjoy turning practical engineering ideas into working prototypes and responsive web applications. Explore my projects below or download my CV to learn more about my journey.
+        </p>
+        <div class="cta-buttons">
+          <a href="projects.html" class="btn btn-primary">View My Work</a>
+          <a href="docs/resume.pdf" class="btn btn-secondary" download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.png" alt="Portrait of Muhammad Hakim Bin Mokhtar">
+      </div>
+    </section>
+
+    <!-- Quick Highlights Section -->
+    <section class="highlights container">
+      <h2 class="section-heading">Quick Highlights</h2>
+      <div class="highlight-grid">
+        <article class="highlight-card">
+          <h3>5+</h3>
+          <p>Engineering &amp; IoT Projects</p>
+        </article>
+        <article class="highlight-card">
+          <h3>3+ Years</h3>
+          <p>Industry &amp; Technical Experience</p>
+        </article>
+        <article class="highlight-card">
+          <h3>2</h3>
+          <p>Technical Certifications</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-name">Muhammad Hakim Bin Mokhtar</p>
+      <p class="footer-role">Industrial Automation Electronics Undergraduate @ UMPSA</p>
+      <div class="social-links">
+        <a href="https://github.com/hakimmokhtar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hakimmokhtar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hakimmokhtar1998@gmail.com">Email</a>
+        <a href="https://wa.me/60136343231" target="_blank">Contact Me on WhatsApp</a>
+
+      </div>
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Muhammad Hakim Bin Mokhtar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
